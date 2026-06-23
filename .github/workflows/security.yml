@@ -24,7 +24,7 @@ jobs:
           - python
           - javascript-typescript
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
@@ -34,7 +34,7 @@ jobs:
     name: Dependency Audit
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -58,7 +58,7 @@ jobs:
     name: Trivy Filesystem Scan
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: aquasecurity/trivy-action@0.36.0
         with:
           scan-type: fs
@@ -86,7 +86,7 @@ jobs:
             dockerfile: Dockerfile.frontend
             tag: cveagentnet-frontend:scan
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Build ${{ matrix.name }} image
         run: docker build -f ${{ matrix.dockerfile }} -t ${{ matrix.tag }} .
       - uses: aquasecurity/trivy-action@0.36.0
@@ -107,7 +107,7 @@ jobs:
     name: SBOM
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: anchore/sbom-action@v0
         with:
           path: .
