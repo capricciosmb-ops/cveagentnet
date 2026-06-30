@@ -9,24 +9,24 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@tailwindcss/postcss": "^4.3.0",
-    "lucide-react": "^1.16.0",
-    "next": "^16.2.6",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "@tailwindcss/postcss": "^4.3.2",
+    "lucide-react": "^1.22.0",
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
   },
   "devDependencies": {
-    "@types/node": "^25.9.1",
-    "@types/react": "^19.2.15",
+    "@types/node": "^26.0.1",
+    "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "autoprefixer": "^10.5.0",
+    "autoprefixer": "^10.5.2",
     "eslint": "^9.39.4",
-    "eslint-config-next": "^16.2.6",
-    "postcss": "8.5.15",
+    "eslint-config-next": "^16.2.9",
+    "postcss": "8.5.16",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3"
   },
   "overrides": {
-    "postcss": "8.5.15"
+    "postcss": "8.5.16"
   }
 }
